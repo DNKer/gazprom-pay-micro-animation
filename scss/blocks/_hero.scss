@@ -1,0 +1,68 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  background-color: $color-white;
+  animation: showHero $transition-800;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+
+  &__wrapper {
+    display: flex;
+    gap: 56px;
+    align-items: center;
+    padding: 70px 0;
+  }
+
+  &__heading {
+    margin: 0 0 24px;
+    min-width: 620px;
+    color: $color-black-russian;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 48px;
+    animation: fadeInUp 1s ease 2s both;
+  }
+
+  &__text {
+    margin: 0 0 48px;
+    color: $color-black-russian;
+    font-size: 18px;
+    font-weight: 450;
+    line-height: 24px;
+    animation: fadeInDown 1s ease 2.4s both;
+  }
+
+  &__buttons {
+    display: flex;
+    gap: 16px;
+    animation: fadeInDown 1s ease 2.8s both;
+  }
+
+  &__download {
+    padding: 18px 32px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+  }
+
+  &__button {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    padding: 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: $color-royal-blue-1;
+  }
+
+  &__image {
+    animation: showImage 2s ease both;
+    transform-origin: left;
+  }
+}
